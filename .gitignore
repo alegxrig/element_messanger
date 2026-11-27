@@ -1,2 +1,14 @@
+# Environment variables
 .env
 
+# Backup files
+*.bak*
+
+# Cryptographic keys & local certificates
+*.key
+*.pem
+*.crt
+
+# Active configs with secrets (keep .example templates instead)
+synapse/homeserver.yaml
+livekit/livekit.yaml
